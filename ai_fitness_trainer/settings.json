@@ -1,0 +1,12 @@
+{
+    "camera_index": 0,
+    "selected_level": "Beginner",
+    "selected_goal": "Fat Loss",
+    "voice_feedback": true,
+    "voice_commands": true,
+    "rest_duration": 30,
+    "model_complexity": 1,
+    "smoothing_alpha": 0.35,
+    "target_reps_per_set": 10,
+    "theme": "Dark Mode"
+}
